@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeeva K | Java Full Stack Developer</title>
+    <meta name="description" content="Futuristic, premium portfolio of Jeeva K, Java Full Stack Developer.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&family=Space+Grotesk:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/index.min.js"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-glow" id="cursor-glow"></div>
+    <div class="cursor-dot" id="cursor-dot"></div>
+
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+    
+    <!-- Navbar -->
+    <nav class="navbar glass-nav" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#home"><span class="highlight">&lt;</span>Jeeva<span class="highlight">/&gt;</span></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+    
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <div class="profile-container">
+                    <!-- Custom Portrait Scan Animation -->
+                    <div class="face-scan-wrapper interactive" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-perspective="1000">
+                        <img src="./assets/Jeeva_Photo.jpeg" alt="Jeeva K" class="profile-img portrait-img" onerror="this.src='https://via.placeholder.com/250x300/0ea5e9/ffffff?text=Portrait'">
+                        <div class="scan-line"></div>
+                        <div class="face-corners"></div>
+                    </div>
+                </div>
+                
+                <h1 class="hero-title glitch-text" data-text="Jeeva K">
+                    Hi, I'm <span class="highlight">Jeeva K</span>
+                </h1>
+                
+                <h2 class="hero-role">
+                    <span id="typed-text"></span>
+                </h2>
+                
+                <p class="hero-location">
+                    <i class="fas fa-map-marker-alt"></i> Salem, Tamil Nadu, India
+                </p>
+                
+                <div class="hero-cta">
+                    <a href="./assets/Jeeva.K.pdf" download="Jeeva_K_Resume.pdf" class="btn btn-primary glass-panel">
+                        <i class="fas fa-download"></i> Download Resume
+                    </a>
+                    <a href="#contact" class="btn btn-secondary glass-panel">
+                        <i class="fas fa-terminal"></i> Contact Me
+                    </a>
+                    <a href="https://github.com/JEEVAKRISH04" target="_blank" class="btn btn-icon glass-panel">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <a href="#about">
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                </a>
+            </div>
+        </section>
+        
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="section-container">
+                <h2 class="section-title reveal-left"><span class="highlight">01.</span> About Me</h2>
+                <div class="about-content">
+                    <div class="about-text glass-panel reveal-bottom">
+                        <p>I am a passionate and innovative Java Full Stack Developer with a strong foundation in building scalable, secure, and user-friendly web applications.</p>
+                        <p>Currently specializing in microservices architecture, RESTful API design, and modern frontend frameworks, my goal is to craft digital experiences that make a difference.</p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <h3 class="highlight">2+</h3>
+                                <p>Years Experience</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3 class="highlight">10+</h3>
+                                <p>Projects Completed</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image-wrapper reveal-right disabled-3d">
+                        <div class="about-img-glow"></div>
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Code Workspace" class="about-img interactive" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.5">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="section-container">
+                <h2 class="section-title reveal-left"><span class="highlight">02.</span> Technical Arsenal</h2>
+                <div class="skills-container reveal-bottom">
+                    <div class="skill-category glass-panel">
+                        <h3 class="category-name"><i class="fas fa-code"></i> Languages</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag reveal-scale"><i class="fab fa-java skill-icon"></i> Java</span>
+                            <span class="skill-tag reveal-scale"><i class="fab fa-js skill-icon"></i> JavaScript</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category glass-panel">
+                        <h3 class="category-name"><i class="fas fa-server"></i> Backend</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag reveal-scale"><i class="fas fa-leaf skill-icon"></i> Spring Boot</span>
+                            <span class="skill-tag reveal-scale"><i class="fas fa-database skill-icon"></i> Hibernate</span>
+                            <span class="skill-tag reveal-scale"><i class="fas fa-plug skill-icon"></i> JDBC</span>
+                            <span class="skill-tag reveal-scale"><i class="fas fa-server skill-icon"></i> Servlets</span>
+                            <span class="skill-tag reveal-scale"><i class="fas fa-file-code skill-icon"></i> JSP</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category glass-panel">
+                        <h3 class="category-name"><i class="fas fa-desktop"></i> Frontend</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag reveal-scale"><i class="fab fa-html5 skill-icon"></i> HTML5</span>
+                            <span class="skill-tag reveal-scale"><i class="fab fa-css3-alt skill-icon"></i> CSS3</span>
+                            <span class="skill-tag reveal-scale"><i class="fab fa-js-square skill-icon"></i> JS (ES6+)</span>
+                            <span class="skill-tag reveal-scale"><i class="fab fa-react skill-icon"></i> ReactJS</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass-panel">
+                        <h3 class="category-name"><i class="fas fa-database"></i> Database & Arch</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag reveal-scale"><i class="fas fa-database skill-icon"></i> MySQL</span>
+                            <span class="skill-tag reveal-scale"><i class="fas fa-network-wired skill-icon"></i> Microservices</span>
+                            <span class="skill-tag reveal-scale"><i class="fas fa-exchange-alt skill-icon"></i> REST API</span>
+                            <span class="skill-tag reveal-scale"><i class="fas fa-sitemap skill-icon"></i> MVC</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category glass-panel">
+                        <h3 class="category-name"><i class="fas fa-tools"></i> Tools & Cloud</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag reveal-scale"><i class="fab fa-git-alt skill-icon"></i> Git</span>
+                            <span class="skill-tag reveal-scale"><i class="fab fa-github skill-icon"></i> GitHub</span>
+                            <span class="skill-tag reveal-scale"><i class="fab fa-aws skill-icon"></i> AWS Fundamentals</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category glass-panel">
+                        <h3 class="category-name"><i class="fas fa-brain"></i> Concepts</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag reveal-scale"><i class="fas fa-cube skill-icon"></i> OOP</span>
+                            <span class="skill-tag reveal-scale"><i class="fas fa-project-diagram skill-icon"></i> Distributed Systems</span>
+                            <span class="skill-tag reveal-scale"><i class="fas fa-robot skill-icon"></i> Generative AI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="floating-icons">
+                <i class="fab fa-java float-icon" style="top: 20%; left: 10%;"></i>
+                <i class="fab fa-js float-icon" style="top: 70%; left: 85%;"></i>
+                <i class="fab fa-react float-icon" style="top: 40%; left: 90%;"></i>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="section-container">
+                <h2 class="section-title reveal-left"><span class="highlight">03.</span> Featured Work</h2>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-panel interactive reveal-bottom" data-tilt data-tilt-max="5" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.2">
+                        <div class="project-img-wrapper">
+                            <!-- Try to use a food related modern placeholder image -->
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Food Delivery Microservices" class="project-img">
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-icon project-link"><i class="fab fa-github"></i></a>
+                                <a href="#" class="btn btn-icon project-link"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <p class="project-type highlight-secondary">Full Stack Application</p>
+                            <h3 class="project-title">Food Ordering Microservices</h3>
+                            <p class="project-desc">A scalable food ordering web application using a microservices architecture. Features restaurant management, user authentication, cart, order processing and an admin panel.</p>
+                            <div class="project-tech">
+                                <span>Java</span>
+                                <span>Spring Boot</span>
+                                <span>ReactJS</span>
+                                <span>MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2 -->
+                    <div class="project-card glass-panel interactive reveal-bottom" data-tilt data-tilt-max="5" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.2">
+                        <div class="project-img-wrapper">
+                            <!-- Try to use AI / detection related placeholder image -->
+                            <img src="https://images.unsplash.com/photo-1544652255-bfaeb369e5d4?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Animal Detection API" class="project-img">
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-icon project-link"><i class="fab fa-github"></i></a>
+                                <a href="#" class="btn btn-icon project-link"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <p class="project-type highlight-secondary">Computer Vision API</p>
+                            <h3 class="project-title">Animal Detection System</h3>
+                            <p class="project-desc">Implemented a real-time object detection system leveraging OpenCV and machine learning algorithms to accurately identify and classify animal species in varying environments.</p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>OpenCV</span>
+                                <span>Machine Learning</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section">
+            <div class="section-container">
+                <h2 class="section-title reveal-left"><span class="highlight">04.</span> Experience Timeline</h2>
+                <div class="timeline">
+                    <div class="timeline-line"></div>
+                    <div class="timeline-item reveal-bottom">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel" data-tilt data-tilt-max="2" data-tilt-glare="true" data-tilt-max-glare="0.1">
+                            <div class="timeline-date highlight">Jan 2024 - Present</div>
+                            <h3 class="timeline-role">Java Full Stack Trainee</h3>
+                            <h4 class="timeline-company"><i class="fas fa-building"></i> TAP Academy</h4>
+                            <p class="timeline-desc">Intensive training program focusing on end-to-end web application development using Java, Spring Boot, MySQL, and ReactJS. Completed multiple full-stack projects mimicking industry standards.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item reveal-bottom">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel" data-tilt data-tilt-max="2" data-tilt-glare="true" data-tilt-max-glare="0.1">
+                            <div class="timeline-date highlight">May 2023 - Nov 2023</div>
+                            <h3 class="timeline-role">Android Development Intern</h3>
+                            <h4 class="timeline-company"><i class="fas fa-mobile-alt"></i> KT Telematics Solutions</h4>
+                            <p class="timeline-desc">Assisted in developing and maintaining Android applications for telematics data tracking. Implemented GPS mapping features and API integrations, improving app performance by 15%.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Achievements Section -->
+        <section id="education-achievements" class="section">
+            <div class="section-container dual-column">
+                <div class="column reveal-left">
+                    <h2 class="section-title"><span class="highlight">05.</span> Education</h2>
+                    <div class="cards-list">
+                        <div class="list-card glass-panel interactive reveal-rotate">
+                            <div class="card-icon"><i class="fas fa-graduation-cap highlight"></i></div>
+                            <div class="card-text">
+                                <h3>Bachelor of Engineering (CSE)</h3>
+                                <h4>University Name</h4>
+                                <ul class="ed-details">
+                                    <li><i class="fas fa-check-circle"></i> Specialization in Software Engineering</li>
+                                    <li><i class="fas fa-check-circle"></i> Core subjects: Data Structures, Algorithms, DBMS</li>
+                                </ul>
+                                <p class="text-muted">2020 - 2024 | CGPA: 8.5</p>
+                            </div>
+                        </div>
+                        <div class="list-card glass-panel interactive reveal-rotate">
+                            <div class="card-icon"><i class="fas fa-school highlight-secondary"></i></div>
+                            <div class="card-text">
+                                <h3>Higher Secondary</h3>
+                                <h4>School Name</h4>
+                                <ul class="ed-details">
+                                    <li><i class="fas fa-check-circle"></i> Computer Science Group</li>
+                                </ul>
+                                <p class="text-muted">2018 - 2020 | Grade: 90%</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="column reveal-right">
+                    <h2 class="section-title"><span class="highlight">06.</span> Credentials</h2>
+                    <div class="badges-grid">
+                        <div class="achievement-badge glass-panel interactive">
+                            <div class="badge-icon"><i class="fas fa-certificate text-gold"></i></div>
+                            <h4>AWS Certified Cloud Practitioner</h4>
+                            <p>Amazon Web Services</p>
+                        </div>
+                        <div class="achievement-badge glass-panel interactive">
+                            <div class="badge-icon"><i class="fas fa-trophy text-silver"></i></div>
+                            <h4>Hackathon Winner</h4>
+                            <p>TechFest 2023</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="section-container">
+                <h2 class="section-title reveal-left"><span class="highlight">07.</span> Get In Touch</h2>
+                <div class="contact-wrapper">
+                    <div class="contact-info glass-panel reveal-bottom">
+                        <h3>Let's build something <span class="highlight">amazing</span> together.</h3>
+                        <p>I'm currently looking for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+                        
+                        <div class="contact-methods">
+                            <a href="mailto:Jeevakrish04@gmail.com" class="contact-method interactive">
+                                <i class="fas fa-envelope highlight"></i>
+                                <span>Jeevakrish04@gmail.com</span>
+                            </a>
+                            <a href="tel:+917845306640" class="contact-method interactive">
+                                <i class="fas fa-phone highlight-secondary"></i>
+                                <span>+91 78453 06640</span>
+                            </a>
+                        </div>
+                        
+                        <div class="social-links-lg">
+                            <a href="https://github.com/JEEVAKRISH04" target="_blank" class="social-icon interactive"><i class="fab fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/jeeva-krish/" target="_blank" class="social-icon interactive"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form glass-panel reveal-bottom" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" required class="form-control" autocomplete="off">
+                            <label for="name" class="form-label">Name</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" required class="form-control" autocomplete="off">
+                            <label for="email" class="form-label">Email</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" required class="form-control" rows="4"></textarea>
+                            <label for="message" class="form-label">Message</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn cursor-interactive">
+                            <span>Send Message</span> <i class="fas fa-paper-plane"></i>
+                            <div class="btn-ripple"></div>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-logo">
+                    <span class="highlight">&lt;</span>Jeeva<span class="highlight">/&gt;</span>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Jeeva K. Developed with <i class="fas fa-code text-accent"></i> & Passion.</p>
+                <div class="footer-social">
+                    <a href="https://github.com/JEEVAKRISH04" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/jeeva-krish/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Back to top button -->
+    <a href="#home" class="back-to-top glass-panel interactive" id="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="script.js"></script>
+</body>
+</html>
